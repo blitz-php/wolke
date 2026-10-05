@@ -100,7 +100,7 @@ class BelongsToMany extends Relation
      *
      * @var class-string<TPivotModel>
      */
-    protected string $using = null;
+    protected ?string $using = null;
 
     /**
      * Le nom de l'accesseur à utiliser pour la relation "pivot".
