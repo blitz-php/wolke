@@ -51,11 +51,6 @@
         "cs": "Vérifie les normes de codage",
         "cs:fix": "Corrigle le style de codage"
     },
-    "extra": {
-        "branch-alias": {
-            "dev-main": "1.x-dev"
-        }
-    },
     "prefer-stable": true,
     "config": {
         "sort-packages": true
