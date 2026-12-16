@@ -17,7 +17,7 @@
     "minimum-stability": "dev",
     "require": {
         "php": "^8.2",
-        "blitz-php/database": "^1.0.0-rc"
+        "blitz-php/database": "^1.4"
     },
     "require-dev": {
         "blitz-php/coding-standard": "^1.6",
